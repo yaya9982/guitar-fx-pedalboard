@@ -88,7 +88,7 @@ export const PEDAL_TYPES = [
   // ----- DYNAMICS -----
   {
     id: 'compressor', label: 'Compressor', category: 'dynamics', color: 'oklch(64% 0.03 250)',
-    skin: { src: 'img/compressor-body.webp?v=2', aspect: '400 / 718', knob: 'img/compressor-knob.webp' },
+    skin: { src: 'img/compressor-body.webp?v=3', aspect: '400 / 718', knob: 'img/compressor-knob.webp' },
     blurb: 'Evens out your dynamics — squashes loud notes and lifts quiet ones for a smoother, more consistent volume.',
     about: 'A compressor automatically reduces the volume of anything that crosses a threshold, then applies makeup gain to bring the overall level back up. The result is smoother, more consistent playing — quieter notes sustain longer and pick attacks feel less spiky. Classic for funk/country chicken-pickin\' and for tightening up a solo.',
     createNodes(ctx) {
@@ -112,7 +112,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'vintagecomp', label: 'Dyna Comp', category: 'dynamics', color: 'oklch(55% 0.21 25)', brand: 'mxr', brandLabel: 'MXR',
-    skin: { src: 'img/vintagecomp-body.webp?v=2', aspect: '400 / 733', knob: 'img/vintagecomp-knob.webp' },
+    skin: { src: 'img/vintagecomp-body.webp?v=3', aspect: '400 / 733', knob: 'img/vintagecomp-knob.webp' },
     blurb: 'A single-pole ~1.5s envelope follower with just one knob — the MXR Dyna Comp\'s slow, simple squash.',
     about: 'Modeled on the MXR Dyna Comp: a CA3080 OTA driven by a single-pole envelope detector with a confirmed ~1.5s time constant (calculated from its own C8/R13 values), not the independently-adjustable fast attack/release of a modern compressor. Just one Sensitivity knob, no ratio/knee/attack/release controls, matching the real pedal.',
     createNodes(ctx) {
@@ -131,7 +131,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'cs3', label: 'CS-3', category: 'dynamics', color: 'oklch(62% 0.14 230)', brand: 'boss', brandLabel: 'BOSS',
-    skin: { src: 'img/cs3-body.webp?v=2', aspect: '400 / 748', knob: 'img/cs3-knob.webp' },
+    skin: { src: 'img/cs3-body.webp?v=3', aspect: '400 / 748', knob: 'img/cs3-knob.webp' },
     blurb: 'A hard-knee compressor whose Attack and Release move in opposite directions on one knob — the Boss CS-3.',
     about: 'Modeled on the Boss Compression Sustainer CS-3: a fixed hard knee and high ratio, plus its documented Attack/Release coupling — the two aren\'t independent, turning one lengthens it while shortening the other, unlike the generic Compressor\'s separate knobs.',
     createNodes(ctx) {
@@ -157,7 +157,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'boost', label: 'Clean Boost', category: 'dynamics', color: 'oklch(90% 0.04 95)',
-    skin: { src: 'img/boost-body.webp?v=2', aspect: '400 / 769', knob: 'img/boost-knob.webp' },
+    skin: { src: 'img/boost-body.webp?v=3', aspect: '400 / 769', knob: 'img/boost-knob.webp' },
     blurb: 'A simple volume push with a hint of brightness — no distortion, just louder and clearer.',
     about: 'Clean Boost is a transparent gain stage that raises your signal level (and optionally brightens the top end) without adding distortion of its own. Use it to push a following amp/drive pedal harder, or as a solo-boost to cut through the mix without changing your tone\'s character.',
     createNodes(ctx) {
@@ -174,7 +174,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'limiter', label: 'Limiter', category: 'dynamics', color: 'oklch(56% 0.02 250)',
-    skin: { src: 'img/limiter-body.webp?v=2', aspect: '400 / 739', knob: 'img/limiter-knob.webp' },
+    skin: { src: 'img/limiter-body.webp?v=3', aspect: '400 / 739', knob: 'img/limiter-knob.webp' },
     blurb: 'A safety net that caps sudden loud peaks so nothing spikes or clips.',
     about: 'A limiter is a hard-ratio compressor that puts a ceiling on peak level — anything above the Ceiling knob gets clamped down fast. It\'s mostly transparent at moderate settings and mainly there to catch surprise volume spikes rather than shape your tone.',
     createNodes(ctx) {
@@ -202,7 +202,7 @@ export const PEDAL_TYPES = [
   // ----- DRIVE -----
   {
     id: 'overdrive', label: 'Overdrive', category: 'drive', color: 'oklch(76% 0.15 85)',
-    skin: { src: 'img/overdrive-body.webp?v=2', aspect: '400 / 710', knob: 'img/overdrive-knob.webp' },
+    skin: { src: 'img/overdrive-body.webp?v=3', aspect: '400 / 710', knob: 'img/overdrive-knob.webp' },
     blurb: 'Warm, dynamic grit that cleans up when you play softer — classic blues/rock crunch.',
     about: 'Overdrive gently rounds off the peaks of your signal for a warm, tube-like breakup. It\'s touch-sensitive — dig in and it growls, back off your picking and it cleans up — making it the go-to for blues, classic rock rhythm, and pushing an amp that\'s already got some grit.',
     createNodes(ctx) {
@@ -220,7 +220,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'ts9', label: 'TS9', category: 'drive', color: 'oklch(78% 0.18 145)', brand: 'ibanez', brandLabel: 'Ibanez',
-    skin: { src: 'img/ts9-body.webp?v=2', aspect: '400 / 726', knob: 'img/ts9-knob.webp' },
+    skin: { src: 'img/ts9-body.webp?v=3', aspect: '400 / 726', knob: 'img/ts9-knob.webp' },
     blurb: 'The Ibanez Tube Screamer\'s gentler, longer clipping shoulder — smoother breakup than a generic overdrive.',
     about: 'Modeled on the Ibanez TS9/TS808: two diodes clip symmetrically in an op-amp feedback loop, which follows an asinh-family curve rather than tanh — a much more gradual onset into saturation that never fully hard-saturates. The result breaks up more gently and smoothly than the generic Overdrive.',
     createNodes(ctx) {
@@ -238,7 +238,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'sd1', label: 'SD-1', category: 'drive', color: 'oklch(88% 0.17 95)', brand: 'boss', brandLabel: 'BOSS',
-    skin: { src: 'img/sd1-body.webp?v=2', aspect: '400 / 800', knob: 'img/sd1-knob.webp' },
+    skin: { src: 'img/sd1-body.webp?v=3', aspect: '400 / 800', knob: 'img/sd1-knob.webp' },
     blurb: 'Like the TS9 but comparatively scooped and asymmetric — the Boss Super Overdrive.',
     about: 'Modeled on the Boss SD-1 Super Overdrive: same asinh-family clipping curve family as the TS9, but with confirmed asymmetric clipping (a small DC bias) and a comparatively scooped midrange rather than the TS9\'s more pronounced mids.',
     createNodes(ctx) {
@@ -257,7 +257,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'distortion', label: 'Distortion', category: 'drive', color: 'oklch(66% 0.19 45)',
-    skin: { src: 'img/distortion-body.webp?v=2', aspect: '400 / 721', knob: 'img/distortion-knob.webp' },
+    skin: { src: 'img/distortion-body.webp?v=3', aspect: '400 / 721', knob: 'img/distortion-knob.webp' },
     blurb: 'Harder, more compressed clipping for a heavier, sustained rock/metal crunch.',
     about: 'Distortion clips your signal harder and more consistently than an overdrive, producing a thicker, more compressed, more sustained tone that doesn\'t clean up much no matter how softly you play. Good for rock rhythm and lead tones that need more aggression and sustain.',
     createNodes(ctx) {
@@ -277,7 +277,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'ds1', label: 'DS-1', category: 'drive', color: 'oklch(70% 0.18 50)', brand: 'boss', brandLabel: 'BOSS',
-    skin: { src: 'img/ds1-body.webp?v=2', aspect: '400 / 932', knob: 'img/ds1-knob.webp' },
+    skin: { src: 'img/ds1-body.webp?v=3', aspect: '400 / 932', knob: 'img/ds1-knob.webp' },
     blurb: 'A hard, asymmetric shunt-clip with an asymmetric booster feeding it — the Boss DS-1.',
     about: 'Modeled on the Boss DS-1: diodes shunt the signal to AC ground for a hard-clipping character, fed by an asymmetric booster stage. Only 3 knobs (Dist/Tone/Level), matching the real pedal — no separate Mid control.',
     createNodes(ctx) {
@@ -306,7 +306,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'fuzz', label: 'Fuzz', category: 'drive', color: 'oklch(38% 0.17 18)',
-    skin: { src: 'img/fuzz-body.webp?v=2', aspect: '400 / 711', knob: 'img/fuzz-knob.webp' },
+    skin: { src: 'img/fuzz-body.webp?v=3', aspect: '400 / 711', knob: 'img/fuzz-knob.webp' },
     blurb: 'Thick, buzzy, almost synth-like saturation — the most extreme of the drive pedals.',
     about: 'Fuzz clips the waveform far harder and more asymmetrically than distortion, turning your signal into something closer to a buzzy square wave. It\'s the fuzziest, most saturated, most harmonically dense of the drive family — think 60s/70s psychedelic and stoner rock leads.',
     createNodes(ctx) {
@@ -335,7 +335,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'fuzzface', label: 'Fuzz Face', category: 'drive', color: 'oklch(75% 0.01 260)', brand: 'arbiter', brandLabel: 'Arbiter · England',
-    skin: { src: 'img/fuzzface-body.webp?v=2', aspect: '400 / 403', knob: 'img/fuzzface-knob.webp' },
+    skin: { src: 'img/fuzzface-body.webp?v=3', aspect: '400 / 403', knob: 'img/fuzzface-knob.webp' },
     blurb: 'Two soft-then-hard clipping stages with opposing gain — the Dallas Arbiter Fuzz Face (germanium).',
     about: 'Modeled on the Dallas Arbiter Fuzz Face (germanium), per GEOFEX\'s own circuit analysis: a voltage-feedback-biasing topology where Q1 clips soft/mushy first and Q2 clips hard on the same polarity, and the two stages\' gains move in opposite directions as the Fuzz knob turns (more of the signal feeds back to bias Q1 as Q2\'s gain rises). Upgraded from the earlier single-shaper version to this real 2-stage cascade.',
     createNodes(ctx) {
@@ -370,7 +370,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'rat2', label: 'Rat 2', category: 'drive', color: 'oklch(24% 0.01 260)',
-    skin: { src: 'img/rat2-body.webp?v=2', aspect: '400 / 717', knob: 'img/rat2-knob.webp' },
+    skin: { src: 'img/rat2-body.webp?v=3', aspect: '400 / 717', knob: 'img/rat2-knob.webp' },
     blurb: 'A harder-clipping op-amp fuzz-drive with a much wider Filter sweep than a typical tone knob.',
     about: 'Modeled on the ProCo Rat 2: an LM308 op-amp driving silicon diodes shunted across the feedback path for a harder clip than a typical overdrive, plus its "Filter" knob\'s real, unusually wide 475Hz-32kHz lowpass sweep.',
     createNodes(ctx) {
@@ -388,7 +388,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'bd2', label: 'BD-2', category: 'drive', color: 'oklch(42% 0.18 260)', accent: 'oklch(78% 0.13 85)', trim: 'oklch(78% 0.13 85)', brand: 'boss', brandLabel: 'BOSS',
-    skin: { src: 'img/bd2-body.webp?v=2', aspect: '400 / 766', knob: 'img/bd2-knob.webp' },
+    skin: { src: 'img/bd2-body.webp?v=3', aspect: '400 / 766', knob: 'img/bd2-knob.webp' },
     blurb: 'Two cascaded soft-then-hard clipping stages — the Boss Blues Driver.',
     about: 'Modeled on the Boss Blues Driver: two cascaded FET/op-amp clipping stages in series (confirmed via a direct circuit-analysis article), rather than the single shaper stage every other generic drive pedal here uses.',
     createNodes(ctx) {
@@ -410,7 +410,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'bigmuff', label: 'Big Muff Pi', category: 'drive', color: 'oklch(80% 0.01 260)', brand: 'ehx', brandLabel: 'electro-harmonix',
-    skin: { src: 'img/bigmuff-body.webp?v=2', aspect: '400 / 658', knob: 'img/bigmuff-knob.webp' },
+    skin: { src: 'img/bigmuff-body.webp?v=3', aspect: '400 / 658', knob: 'img/bigmuff-knob.webp' },
     blurb: 'Two clipping stages (soft, then hard) feeding a scooped-mid tone crossfade — the Electro-Harmonix Big Muff Pi.',
     about: 'Modeled on the Electro-Harmonix Big Muff Pi: 2 cascaded clipping stages (the first "softly clips," the second "repeats the operation... creating the hard clip," confirmed via a direct circuit teardown), feeding a real passive-style Tone control that crossfades between a lowpass and a highpass branch rather than one simple filter — which is what produces its ~13.5dB scooped-mid dip at center.',
     createNodes(ctx) {
@@ -439,7 +439,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'klon', label: 'Klon', category: 'drive', color: 'oklch(70% 0.09 80)', accent: 'oklch(28% 0.08 30)', trim: 'oklch(20% 0.02 60)', shape: 'lowbox',
-    skin: { src: 'img/klon-body.webp?v=2', aspect: '400 / 541', knob: 'img/klon-knob.webp' },
+    skin: { src: 'img/klon-body.webp?v=3', aspect: '400 / 541', knob: 'img/klon-knob.webp' },
     blurb: 'A mostly-clean parallel blend around a mild germanium-style shaper — the Klon Centaur.',
     about: 'Modeled on the Klon Centaur: a dry/wet parallel blend (a simplification of the real 3-path circuit down to 2 paths) around a mild germanium-diode-style shaper. The single Gain knob drives the dirty path up and the clean path down together in one linked motion, mirroring the real Klon\'s dual-gang Gain potentiometer rather than two independent wet/dry knobs.',
     createNodes(ctx) {
@@ -469,7 +469,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'bitcrusher', label: 'Bit Crusher', category: 'drive', color: 'oklch(64% 0.18 230)',
-    skin: { src: 'img/bitcrusher-body.webp?v=2', aspect: '400 / 695', knob: 'img/bitcrusher-knob.webp' },
+    skin: { src: 'img/bitcrusher-body.webp?v=3', aspect: '400 / 695', knob: 'img/bitcrusher-knob.webp' },
     blurb: 'Lo-fi, digital, crunchy degradation — like an old sampler or broken speaker.',
     about: 'Bit Crusher reduces the resolution and effective sample rate of your signal, adding gritty, aliased, digital-sounding artifacts rather than analog warmth. Great for lo-fi, glitchy, or industrial textures that sound deliberately broken/degraded.',
     createNodes(ctx) {
@@ -486,7 +486,7 @@ export const PEDAL_TYPES = [
   // ----- FILTER / WAH -----
   {
     id: 'wah', label: 'Wah', category: 'filter', color: 'oklch(55% 0.22 25)',
-    skin: { src: 'img/wah.webp?v=2', aspect: '400 / 1081' },
+    skin: { src: 'img/wah.webp?v=3', aspect: '400 / 1081' },
     blurb: 'A vocal "wah-wah" sweep you control manually with the Treadle knob.',
     about: 'Wah sweeps a narrow resonant filter across the frequency spectrum, creating the classic vocal-like "wah" sound. Here the Treadle knob stands in for the pedal\'s rocking motion — sweep it while playing for the classic funk/rock wah effect, or park it at a fixed spot for a fixed tonal color.',
     createNodes(ctx) {
@@ -503,7 +503,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'crybaby', label: 'Cry Baby', category: 'filter', color: 'oklch(18% 0.01 260)', shape: 'wedge',
-    skin: { src: 'img/crybaby.webp?v=4', aspect: '400 / 1037' },
+    skin: { src: 'img/crybaby.webp?v=5', aspect: '400 / 1037' },
     blurb: 'A vocal wah tuned to the real Dunlop GCB-95\'s exact sweep range.',
     about: 'Modeled on the Dunlop Cry Baby GCB-95: a fixed 450Hz-1600Hz resonant sweep (the real circuit\'s L1/C2 values, confirmed from a teardown) with no exposed resonance knob, since the real pedal doesn\'t have one — just Treadle and Level.',
     createNodes(ctx) {
@@ -519,7 +519,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'autowah', label: 'Auto-Wah', category: 'filter', color: 'oklch(55% 0.16 305)',
-    skin: { src: 'img/autowah-body.webp?v=2', aspect: '400 / 796', knob: 'img/autowah-knob.webp' },
+    skin: { src: 'img/autowah-body.webp?v=3', aspect: '400 / 796', knob: 'img/autowah-knob.webp' },
     blurb: 'The same wah sweep, but automatic — a steady rhythmic filter cycle instead of manual control.',
     about: 'Auto-Wah applies the same vocal filter sweep as a manual wah, but driven by a built-in LFO instead of your foot, so it cycles automatically and rhythmically. Great for funk rhythm parts where you want a wah texture without having to work a treadle.',
     createNodes(ctx) {
@@ -542,7 +542,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'envfilter', label: 'Envelope Filter', category: 'filter', color: 'oklch(58% 0.18 320)',
-    skin: { src: 'img/envfilter-body.webp?v=2', aspect: '400 / 707', knob: 'img/envfilter-knob.webp' },
+    skin: { src: 'img/envfilter-body.webp?v=3', aspect: '400 / 707', knob: 'img/envfilter-knob.webp' },
     blurb: 'A "touch wah" that opens up the harder you play, and closes as notes decay.',
     about: 'Envelope Filter (like a classic Mu-Tron) tracks your playing dynamics and opens its filter sweep in response — dig in and it snaps open, let a note decay and it closes back down. It\'s the funkiest of the filter pedals since the sweep responds directly to your picking touch rather than a fixed rate.',
     createNodes(ctx) {
@@ -566,7 +566,7 @@ export const PEDAL_TYPES = [
   // ----- MODULATION -----
   {
     id: 'chorus', label: 'Chorus', category: 'modulation', color: 'oklch(70% 0.13 235)',
-    skin: { src: 'img/chorus-body.webp?v=2', aspect: '400 / 796', knob: 'img/chorus-knob.webp' },
+    skin: { src: 'img/chorus-body.webp?v=3', aspect: '400 / 796', knob: 'img/chorus-knob.webp' },
     blurb: 'Thick, shimmery doubling — like two guitars playing slightly out of tune together.',
     about: 'Chorus splits your signal, delays and pitch-modulates one copy, and blends it back with the dry signal, creating a lush, shimmering, slightly detuned doubling effect. Classic for clean 80s rhythm tones and adding width/shimmer to a clean or lightly-driven sound.',
     createNodes(ctx) {
@@ -581,7 +581,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'ce2', label: 'CE-2', category: 'modulation', color: 'oklch(35% 0.13 260)', brand: 'boss', brandLabel: 'BOSS',
-    skin: { src: 'img/ce2-body.webp?v=2', aspect: '400 / 777', knob: 'img/ce2-knob.webp' },
+    skin: { src: 'img/ce2-body.webp?v=3', aspect: '400 / 777', knob: 'img/ce2-knob.webp' },
     blurb: 'The Boss CE-2\'s triangle-LFO sweep and BBD-style band-limited wet signal.',
     about: 'Modeled on the Boss CE-2/CE-2W: a triangle (not sine) LFO drives the modulation, and its BBD chip\'s anti-aliasing filter band-limits the wet signal to roughly 6.6-6.9kHz — both confirmed from a direct circuit teardown and Roland\'s own spec sheet.',
     createNodes(ctx) {
@@ -601,7 +601,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'flanger', label: 'Flanger', category: 'modulation', color: 'oklch(60% 0.19 335)',
-    skin: { src: 'img/flanger-body.webp?v=2', aspect: '400 / 711', knob: 'img/flanger-knob.webp' },
+    skin: { src: 'img/flanger-body.webp?v=3', aspect: '400 / 711', knob: 'img/flanger-knob.webp' },
     blurb: 'Swooshy, jet-plane-like sweeping — more intense and metallic than chorus.',
     about: 'Flanger mixes your signal with a very short, modulated delayed copy plus feedback, creating a sweeping, metallic, "jet engine" comb-filtering sound. More aggressive and resonant than chorus — a signature of psychedelic and 80s rock.',
     createNodes(ctx) {
@@ -616,7 +616,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'phaser', label: 'Phaser', category: 'modulation', color: 'oklch(52% 0.18 295)',
-    skin: { src: 'img/phaser-body.webp?v=2', aspect: '400 / 731', knob: 'img/phaser-knob.webp' },
+    skin: { src: 'img/phaser-body.webp?v=3', aspect: '400 / 731', knob: 'img/phaser-knob.webp' },
     blurb: 'Swirly, sweeping notches — a smoother, less metallic cousin of flanger.',
     about: 'Phaser sweeps a series of notch filters through the frequency spectrum using all-pass stages, producing a smooth, swirling modulation without the metallic comb-filtering of a flanger. Iconic on funk rhythm parts and classic rock leads.',
     createNodes(ctx) {
@@ -648,7 +648,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'phase90', label: 'Phase 90', category: 'modulation', color: 'oklch(72% 0.18 55)', brand: 'mxr', brandLabel: 'MXR',
-    skin: { src: 'img/phase90-body.webp?v=2', aspect: '400 / 733', knob: 'img/phase90-knob.webp' },
+    skin: { src: 'img/phase90-body.webp?v=3', aspect: '400 / 733', knob: 'img/phase90-knob.webp' },
     blurb: 'The MXR Phase 90\'s real 4-stage circuit — 2 sweeping notches instead of the generic Phaser\'s 3.',
     about: 'Modeled on the MXR Phase 90: 4 JFET-based phase-shifting stages create 2 sweeping notches (confirmed directly from a circuit teardown), vs. the generic Phaser\'s 6 stages/3 notches.',
     createNodes(ctx) {
@@ -680,7 +680,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'tremolo', label: 'Tremolo', category: 'modulation', color: 'oklch(65% 0.12 185)',
-    skin: { src: 'img/tremolo-body.webp?v=2', aspect: '400 / 715', knob: 'img/tremolo-knob.webp' },
+    skin: { src: 'img/tremolo-body.webp?v=3', aspect: '400 / 715', knob: 'img/tremolo-knob.webp' },
     blurb: 'Rhythmic volume pulsing — the sound turns up and down in a steady wave.',
     about: 'Tremolo rapidly and rhythmically raises and lowers your volume, creating a pulsing, throbbing effect. Simple but iconic — surf rock, spaghetti-western twang, and dreamy indie tones all lean on tremolo.',
     createNodes(ctx) {
@@ -701,7 +701,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'tr2', label: 'TR-2', category: 'modulation', color: 'oklch(52% 0.09 175)', accent: 'oklch(78% 0.13 85)', brand: 'boss', brandLabel: 'BOSS',
-    skin: { src: 'img/tr2-body.webp?v=2', aspect: '400 / 745', knob: 'img/tr2-knob.webp' },
+    skin: { src: 'img/tr2-body.webp?v=3', aspect: '400 / 745', knob: 'img/tr2-knob.webp' },
     blurb: 'The Boss TR-2\'s VCA tremolo with a Wave knob morphing between square, sine, and triangle.',
     about: 'Modeled on the Boss TR-2: confirmed from its own schematic to be VCA-based with a dedicated waveshaping stage between the LFO and the audio path, not a plain sine-on-gain tremolo. The Wave knob crossfades the modulation shape from a soft-edged (trapezoidal, not hard) square, through sine, to triangle.',
     createNodes(ctx) {
@@ -725,7 +725,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'vibrato', label: 'Vibrato', category: 'modulation', color: 'oklch(68% 0.13 200)',
-    skin: { src: 'img/vibrato-body.webp?v=2', aspect: '400 / 801', knob: 'img/vibrato-knob.webp' },
+    skin: { src: 'img/vibrato-body.webp?v=3', aspect: '400 / 801', knob: 'img/vibrato-knob.webp' },
     blurb: 'Pitch wobble instead of volume wobble — a warbling, seasick pitch shimmer.',
     about: 'Vibrato modulates pitch rather than volume, creating a warbling, wavering pitch effect (unlike tremolo, which it\'s often confused with). Used sparingly for a subtle wobble, or pushed hard for a woozy, seasick character.',
     createNodes(ctx) {
@@ -743,7 +743,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'ringmod', label: 'Ring Modulator', category: 'modulation', color: 'oklch(75% 0.19 130)',
-    skin: { src: 'img/ringmod-body.webp?v=2', aspect: '400 / 750', knob: 'img/ringmod-knob.webp' },
+    skin: { src: 'img/ringmod-body.webp?v=3', aspect: '400 / 750', knob: 'img/ringmod-knob.webp' },
     blurb: 'Harsh, metallic, bell-like tones — sounds robotic and inharmonic, not "musical" in the usual sense.',
     about: 'Ring Modulator multiplies your signal by a separate carrier tone, generating new, often dissonant sum-and-difference frequencies that don\'t follow your original note\'s harmonics. The result is clangy, robotic, bell-like, and deliberately inharmonic — a sound-design/experimental effect more than a traditional tone pedal.',
     createNodes(ctx) {
@@ -767,7 +767,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'rotary', label: 'Rotary / Leslie', category: 'modulation', color: 'oklch(58% 0.09 60)',
-    skin: { src: 'img/rotary-body.webp?v=2', aspect: '400 / 642', knob: 'img/rotary-knob.webp' },
+    skin: { src: 'img/rotary-body.webp?v=3', aspect: '400 / 642', knob: 'img/rotary-knob.webp' },
     blurb: 'Swirling, spinning speaker-cabinet sound — the classic rotating organ-speaker effect.',
     about: 'Rotary/Leslie emulates a rotating speaker cabinet\'s combination of pitch, volume, and stereo-panning modulation, creating a rich, swirling, organ-like motion. Classic on clean/lightly-driven tones for a vintage, hypnotic swirl.',
     createNodes(ctx) {
@@ -809,7 +809,7 @@ export const PEDAL_TYPES = [
   // ----- PITCH -----
   {
     id: 'octaver', label: 'Octaver', category: 'pitch', color: 'oklch(45% 0.13 260)',
-    skin: { src: 'img/octaver-body.webp?v=2', aspect: '400 / 854', knob: 'img/octaver-knob.webp' },
+    skin: { src: 'img/octaver-body.webp?v=3', aspect: '400 / 854', knob: 'img/octaver-knob.webp' },
     blurb: 'Adds a deep sub-octave layer underneath your notes for a huge, bass-like low end.',
     about: 'Octaver tracks your note and adds a synthesized copy pitched an octave down, thickening your sound with a deep, bass-like low layer. Great for heavy riffs (think classic doom/stoner tones) or making a single guitar sound twice as big.',
     createNodes(ctx) {
@@ -823,7 +823,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'pitchshift', label: 'Pitch Shifter', category: 'pitch', color: 'oklch(55% 0.16 300)',
-    skin: { src: 'img/pitchshift.webp?v=2', aspect: '400 / 1008' },
+    skin: { src: 'img/pitchshift.webp?v=3', aspect: '400 / 1008' },
     blurb: 'Shifts your note up or down in pitch — from subtle detuning to full harmony intervals.',
     about: 'Pitch Shifter transposes your signal by a set number of semitones, from a slight detune-like thickening at small intervals up to full harmony or octave intervals at larger settings. Use it for harmonized leads, octave-up sparkle, or otherworldly pitch effects.',
     createNodes(ctx) {
@@ -838,7 +838,7 @@ export const PEDAL_TYPES = [
 
   {
     id: 'twelvestring', label: '12-String Sim', category: 'pitch', color: 'oklch(72% 0.12 70)',
-    skin: { src: 'img/twelvestring-body.webp?v=2', aspect: '400 / 658', knob: 'img/twelvestring-knob.webp' },
+    skin: { src: 'img/twelvestring-body.webp?v=3', aspect: '400 / 658', knob: 'img/twelvestring-knob.webp' },
     blurb: 'Plays your 6-string like a 12-string: octave notes on the low strings, shimmer on all.',
     about: 'A real 12-string pairs each of the four low strings (E, A, D, G) with a thinner string an octave higher, while the two top strings (B, E) are doubled in unison, so they shimmer from slight detuning. This pedal copies that: a steep low-pass at the Split frequency feeds a full-wave rectifier (the classic analog octave-up trick) so only the low notes gain an octave, and a copy of the whole signal detuned about 7 cents adds the unison shimmer. It splits by pitch, not by string, so fretted notes above the split get no octave.',
     createNodes(ctx) {
@@ -882,7 +882,7 @@ export const PEDAL_TYPES = [
   // ----- TIME-BASED -----
   {
     id: 'delay', label: 'Delay', category: 'time', color: 'oklch(62% 0.15 55)',
-    skin: { src: 'img/delay-body.webp?v=2', aspect: '400 / 749', knob: 'img/delay-knob.webp' },
+    skin: { src: 'img/delay-body.webp?v=3', aspect: '400 / 749', knob: 'img/delay-knob.webp' },
     blurb: 'Distinct echoes that repeat and fade — classic slap-back to ambient trailing repeats.',
     about: 'Delay records your signal and plays it back after a set time, repeating and fading with each pass. Short times give a tight slap-back (rockabilly), medium times give rhythmic echoes, and long times with high feedback build up into a wash of trailing repeats.',
     createNodes(ctx) {
@@ -906,7 +906,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'reverb', label: 'Reverb', category: 'time', color: 'oklch(45% 0.13 320)',
-    skin: { src: 'img/reverb-body.webp?v=2', aspect: '400 / 709', knob: 'img/reverb-knob.webp' },
+    skin: { src: 'img/reverb-body.webp?v=3', aspect: '400 / 709', knob: 'img/reverb-knob.webp' },
     blurb: 'Simulates the natural echo of a room, hall, or spring tank — adds space and depth.',
     about: 'Reverb simulates the reflections of a physical space, from a tight practice room to a huge hall to a classic spring tank. It doesn\'t repeat like delay — instead it blurs into a smooth wash that gives your tone a sense of size and depth.',
     async createNodes(ctx) {
@@ -929,7 +929,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'shimmerreverb', label: 'Shimmer Reverb', category: 'time', color: 'oklch(55% 0.18 300)',
-    skin: { src: 'img/shimmerreverb-body.webp?v=2', aspect: '400 / 790', knob: 'img/shimmerreverb-knob.webp' },
+    skin: { src: 'img/shimmerreverb-body.webp?v=3', aspect: '400 / 790', knob: 'img/shimmerreverb-knob.webp' },
     blurb: 'A reverb tail that climbs an octave with each repeat — a Boss RV-6 Shimmer mode.',
     about: 'The RV-6\'s exact internal DSP is proprietary and undisclosed, but its Shimmer mode\'s real effect — a reverb tail that climbs in pitch with each repeat — is buildable directly: feeding the existing pitch-shifter worklet back into a feedback delay loop, so each pass through the loop shifts up another octave.',
     createNodes(ctx) {
@@ -955,7 +955,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'dynamicreverb', label: 'Dynamic Reverb', category: 'time', color: 'oklch(48% 0.14 340)',
-    skin: { src: 'img/dynamicreverb-body.webp?v=2', aspect: '400 / 573', knob: 'img/dynamicreverb-knob.webp' },
+    skin: { src: 'img/dynamicreverb-body.webp?v=3', aspect: '400 / 573', knob: 'img/dynamicreverb-knob.webp' },
     blurb: 'Reverb that ducks under your playing and swells back in as notes decay — a Boss RV-6 Dynamic mode.',
     about: 'The RV-6\'s exact internal DSP is proprietary, but its Dynamic mode\'s behavior — reverb wet level tracking your playing dynamics — reuses the same envelope-follower technique already in this app\'s Envelope Filter pedal, applied to the reverb wet mix instead of a filter sweep.',
     async createNodes(ctx) {
@@ -979,7 +979,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'analogdelay', label: 'Analog Delay', category: 'time', color: 'oklch(58% 0.13 65)',
-    skin: { src: 'img/analogdelay-body.webp?v=2', aspect: '400 / 697', knob: 'img/analogdelay-knob.webp' },
+    skin: { src: 'img/analogdelay-body.webp?v=3', aspect: '400 / 697', knob: 'img/analogdelay-knob.webp' },
     blurb: 'Repeats that darken and saturate as they build — the "Analog" mode of a Boss DD-8.',
     about: 'The DD-8\'s internal delay algorithms are proprietary, but its "Analog" mode\'s real, documented character is buildable directly: extra feedback-loop saturation plus a heavier lowpass on each repeat, unlike the clean digital Delay pedal.',
     createNodes(ctx) {
@@ -1003,7 +1003,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'tapedelay', label: 'Tape Delay', category: 'time', color: 'oklch(52% 0.12 50)',
-    skin: { src: 'img/tapedelay-body.webp?v=2', aspect: '400 / 713', knob: 'img/tapedelay-knob.webp' },
+    skin: { src: 'img/tapedelay-body.webp?v=3', aspect: '400 / 713', knob: 'img/tapedelay-knob.webp' },
     blurb: 'Warm, saturated repeats with a subtle pitch wobble — the "Tape" mode of a Boss DD-8.',
     about: 'The DD-8\'s internal delay algorithms are proprietary, but its "Tape" mode\'s real, documented character is buildable directly: saturation plus a tiny modulated (wow/flutter) delay time, unlike the clean digital Delay pedal.',
     createNodes(ctx) {
@@ -1034,7 +1034,7 @@ export const PEDAL_TYPES = [
   // ----- EQ -----
   {
     id: 'exciter', label: 'Exciter', category: 'eq', color: 'oklch(82% 0.07 90)',
-    skin: { src: 'img/exciter-body.webp?v=2', aspect: '400 / 746', knob: 'img/exciter-knob.webp' },
+    skin: { src: 'img/exciter-body.webp?v=3', aspect: '400 / 746', knob: 'img/exciter-knob.webp' },
     blurb: 'Adds subtle high-frequency harmonics to cut through the mix — clearer and more present without just cranking the treble.',
     about: 'A harmonic exciter (the classic "Aphex Aural Exciter" technique) isolates the high end, adds a touch of harmonic saturation to just that band, then blends it back in. Unlike a plain EQ boost — which raises everything up there including hiss and noise — this generates new, musically related overtones, so you get more clarity and cut without harshness. A real mastering-engineer trick, applied straight to your guitar tone.',
     createNodes(ctx) {
@@ -1058,7 +1058,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'graphiceq', label: 'Graphic EQ', category: 'eq', color: 'oklch(60% 0.15 145)',
-    skin: { src: 'img/graphiceq-body.webp?v=2', aspect: '400 / 709', knob: 'img/graphiceq-knob.webp' },
+    skin: { src: 'img/graphiceq-body.webp?v=3', aspect: '400 / 709', knob: 'img/graphiceq-knob.webp' },
     blurb: 'Shapes your tone by boosting or cutting specific frequency bands.',
     about: 'Graphic EQ gives you six frequency bands to boost or cut independently, letting you sculpt your tone precisely — tighten up boomy lows, scoop out boxy mids, or add sizzle on top. Less about a signature sound and more a shaping/correction tool for whatever\'s ahead of it in the chain.',
     createNodes(ctx) {
@@ -1077,7 +1077,7 @@ export const PEDAL_TYPES = [
   },
   {
     id: 'ge7', label: 'GE-7', category: 'eq', color: 'oklch(88% 0.03 85)', brand: 'boss', brandLabel: 'BOSS',
-    skin: { src: 'img/ge7-body.webp?v=2', aspect: '400 / 774', knob: 'img/ge7-knob.webp' },
+    skin: { src: 'img/ge7-body.webp?v=3', aspect: '400 / 774', knob: 'img/ge7-knob.webp' },
     blurb: 'The Boss GE-7\'s exact 7-band layout, boost/cut range, and frequencies.',
     about: 'Modeled directly on Boss\'s own published spec for the GE-7 Graphic Equalizer: seven bands at 100Hz, 200Hz, 400Hz, 800Hz, 1.6kHz, 3.2kHz, and 6.4kHz, each with plus/minus 15dB of boost or cut.',
     createNodes(ctx) {
